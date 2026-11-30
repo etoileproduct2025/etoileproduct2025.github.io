@@ -76,34 +76,99 @@
   .live i{width:6px;height:6px;border-radius:50%;background:#5BC17F;box-shadow:0 0 0 3px rgba(91,193,127,.16);animation:pulse 2.4s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
 
-  /* ---------- hero ---------- */
-  .hero{
-    position:relative;margin:2px 14px 12px;height:180px;
+  /* ---------- workspace greeting ---------- */
+  .ws{
+    position:relative;margin:2px 14px 12px;padding:15px 16px 14px;
     border-radius:24px;overflow:hidden;
-    background:linear-gradient(150deg,#FFF9F0 0%,#FFEED8 58%,#FFE4C4 100%);
-    border:1px solid #F6E4CB;
-    box-shadow:var(--shadow);
+    background:linear-gradient(150deg,#FFF9F0 0%,#FFEEDA 58%,#FFE4C4 100%);
+    border:1px solid #F6E4CB;box-shadow:var(--shadow);
   }
-  .hero-scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-  .bubble{
-    position:absolute;left:13px;top:13px;max-width:63%;
-    background:#fff;border-radius:16px;padding:9px 12px 10px;
-    box-shadow:0 8px 20px rgba(170,120,60,.16);
-    border:1px solid rgba(255,255,255,.9);
+  .ws:before{
+    content:"";position:absolute;right:-34px;top:-46px;width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle,#FFD2A0,rgba(255,210,160,0));
   }
-  .bubble:after{
-    content:"";position:absolute;right:16px;bottom:-7px;width:15px;height:15px;
-    background:#fff;border-radius:0 0 4px 0;transform:rotate(45deg);
-    box-shadow:3px 3px 6px rgba(170,120,60,.08);
+  .ws:after{
+    content:"";position:absolute;left:-44px;bottom:-62px;width:132px;height:132px;border-radius:50%;
+    background:radial-gradient(circle,#FFE1BE,rgba(255,225,190,0));
   }
-  .bubble .who{
-    display:inline-flex;align-items:center;gap:4px;
-    font-size:9.5px;font-weight:800;color:var(--orange-deep);
-    background:#FFF1E2;border-radius:999px;padding:2px 7px;margin-bottom:4px;
+  .ws .eyebrow{
+    position:relative;display:inline-flex;align-items:center;gap:5px;
+    font-size:8.5px;font-weight:800;letter-spacing:.13em;color:#B4803F;
   }
-  .bubble .who i{width:5px;height:5px;border-radius:50%;background:var(--orange)}
-  .bubble p{margin:0;font-size:12.5px;font-weight:700;line-height:1.42;color:#4C3D2E;letter-spacing:-.3px}
-  .bubble p b{color:var(--orange-deep)}
+  .ws .eyebrow i{width:5px;height:5px;border-radius:50%;background:var(--orange)}
+  .ws-hi{
+    position:relative;margin:7px 0 0;font-size:16.5px;font-weight:800;
+    line-height:1.44;letter-spacing:-.7px;color:#3E3126;
+  }
+  .ws-hi b{color:var(--orange-deep)}
+  .ws-hi b.n{font-size:18.5px;letter-spacing:0}
+  .ws-sub{position:relative;margin:5px 0 0;font-size:10px;line-height:1.55;color:#9A8A79;letter-spacing:-.3px}
+  .ws-chips{position:relative;display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+  .chip{
+    display:inline-flex;align-items:center;gap:5px;
+    background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.95);
+    border-radius:999px;padding:4px 9px;font-size:9.5px;font-weight:800;
+    color:#7A6A58;letter-spacing:-.2px;box-shadow:0 1px 3px rgba(160,120,80,.09);
+  }
+  .chip i{width:5px;height:5px;border-radius:50%;flex:0 0 auto}
+  .chip i.g{background:#5BC17F}
+  .chip i.c{background:#E2603F}
+  .chip i.o{background:var(--orange)}
+
+  /* ---------- office map ---------- */
+  .map-card{
+    margin:0 14px 14px;background:#fff;border:1px solid var(--line);
+    border-radius:22px;box-shadow:var(--shadow);overflow:hidden;
+  }
+  .map-head{display:flex;align-items:center;justify-content:space-between;padding:10px 14px 8px}
+  .map-head .eyebrow{font-size:8.5px;font-weight:800;letter-spacing:.14em;color:#B4803F}
+  .map-head em{font-style:normal;font-size:9px;color:#B0A294;letter-spacing:-.2px}
+  .map-wrap{position:relative;margin:0 7px 7px;border-radius:16px;overflow:hidden;background:#F3E7D5}
+  .map-wrap img{display:block;width:100%;height:auto}
+  .pin{
+    position:absolute;transform:translate(-50%,-50%);
+    display:inline-flex;align-items:center;gap:5px;
+    padding:5px 10px;border-radius:999px;white-space:nowrap;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(7px) saturate(1.2);-webkit-backdrop-filter:blur(7px) saturate(1.2);
+    border:1px solid rgba(255,255,255,.95);
+    box-shadow:0 3px 10px rgba(110,70,30,.20);
+    font-size:10px;font-weight:800;letter-spacing:-.3px;color:#4A3B2C;
+    transition:transform .14s ease, background .14s ease;
+  }
+  .pin:active{transform:translate(-50%,-50%) scale(.93);background:#fff}
+  .pin > i{width:6px;height:6px;border-radius:50%;background:var(--pa,#E07A2E);flex:0 0 auto}
+  .pin .pd{
+    position:absolute;top:-3px;right:-3px;width:8px;height:8px;border-radius:50%;
+    background:#E2603F;border:1.6px solid #fff;font-style:normal;
+    box-shadow:0 0 0 2px rgba(226,96,63,.14);
+  }
+
+  /* ---------- 이번 주 마감 ---------- */
+  .dday-card{
+    margin:0 14px;background:#fff;border:1px solid var(--line);
+    border-radius:20px;box-shadow:0 3px 10px rgba(150,110,70,.05);overflow:hidden;
+  }
+  .dd{
+    display:flex;align-items:flex-start;gap:10px;width:100%;
+    padding:11px 12px;border-bottom:1px solid #F6EEE4;
+    transition:background .14s ease;
+  }
+  .dd:last-child{border-bottom:0}
+  .dd:active{background:#FFFBF6}
+  .dd-badge{
+    flex:0 0 48px;text-align:center;border-radius:11px;padding:5px 0 4px;
+    background:#FDEDEA;color:#C0503A;
+  }
+  .dd-badge b{display:block;font-size:9px;font-weight:800;letter-spacing:-.1px;line-height:1.3}
+  .dd-badge > span{display:block;font-size:10px;font-weight:800;line-height:1.3;font-feature-settings:"tnum" 1}
+  .dd-txt{flex:1;min-width:0}
+  .dd-txt b{display:block;font-size:11.5px;font-weight:800;letter-spacing:-.35px;line-height:1.45;color:#44382C;overflow-wrap:anywhere}
+  .dd-txt p{margin:2px 0 0;font-size:10px;line-height:1.5;color:#9A8C7D;letter-spacing:-.25px}
+  .dd.soon .dd-badge{background:#FFF1E2;color:#C4691F}
+  .dd.done .dd-badge{background:#EAF6EE;color:#3C8359}
+  .dd.done .dd-txt b{color:#B3A696}
+  .dd.done .dd-txt p{color:#C0B4A6}
 
   /* ---------- kpi ---------- */
   .kpi{
@@ -396,93 +461,82 @@
         <span>오현아 님 쇼핑몰·업무 통합 현황판</span>
       </div>
     </div>
-    <div class="live"><i></i>11.30 · 14:00</div>
+    <div class="live"><i></i>11.30 · 15:00</div>
   </header>
 
   <!-- ================= HOME ================= -->
   <section class="view is-active" data-view="home">
 
-    <div class="hero">
-      <svg class="hero-scene" viewBox="0 0 358 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="nanaBody" x1=".15" y1="0" x2=".9" y2="1">
-            <stop offset="0%" stop-color="#FFC078"/>
-            <stop offset="45%" stop-color="#FA9B45"/>
-            <stop offset="100%" stop-color="#EA7A24"/>
-          </linearGradient>
-          <linearGradient id="wallGlow" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#FFDFAF" stop-opacity=".85"/>
-            <stop offset="100%" stop-color="#FFDFAF" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="deskG" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#F1D6B1"/>
-            <stop offset="100%" stop-color="#E3C094"/>
-          </linearGradient>
-          <radialGradient id="chairG" cx=".5" cy=".3" r=".8">
-            <stop offset="0%" stop-color="#FFE7C8"/>
-            <stop offset="100%" stop-color="#F6CE9C"/>
-          </radialGradient>
-          <filter id="nanaShadow" x="-30%" y="-30%" width="160%" height="170%">
-            <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#C4802F" flood-opacity=".22"/>
-          </filter>
-        </defs>
-
-        <circle cx="304" cy="40" r="46" fill="url(#wallGlow)"/>
-        <circle cx="58" cy="150" r="30" fill="#FFDCAE" opacity=".26"/>
-
-        <!-- sparkles -->
-        <path d="M316 34l1.5 3.8 3.8 1.5-3.8 1.5-1.5 3.8-1.5-3.8-3.8-1.5 3.8-1.5z" fill="#FFC98A" opacity=".95"/>
-        <path d="M232 82l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1z" fill="#FFD3A0" opacity=".8"/>
-        <circle cx="344" cy="30" r="2.4" fill="#FFD9AE" opacity=".9"/>
-        <circle cx="238" cy="34" r="1.8" fill="#FFD9AE" opacity=".7"/>
-
-        <!-- mascot: 나나 (orange ㄴ) -->
-        <g filter="url(#nanaShadow)">
-          <path d="M262 48V110H311" fill="none" stroke="url(#nanaBody)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- gloss -->
-          <ellipse cx="252" cy="58" rx="5.2" ry="6" fill="#FFE6C6" opacity=".3"/>
-          <!-- eyes -->
-          <ellipse cx="253" cy="68" rx="2.9" ry="3.5" fill="#5B3416"/>
-          <ellipse cx="270" cy="68" rx="2.9" ry="3.5" fill="#5B3416"/>
-          <circle cx="253.9" cy="66.6" r="1" fill="#fff"/>
-          <circle cx="270.9" cy="66.6" r="1" fill="#fff"/>
-          <!-- blush -->
-          <ellipse cx="246.5" cy="77" rx="3.6" ry="2.3" fill="#FF8E6B" opacity=".45"/>
-          <ellipse cx="275.5" cy="77" rx="3.6" ry="2.3" fill="#FF8E6B" opacity=".45"/>
-          <!-- smile -->
-          <path d="M255 78.5q6.5 5 13 0" fill="none" stroke="#7A4118" stroke-width="2.1" stroke-linecap="round"/>
-          <!-- feet -->
-          <path d="M258 126h14a2 2 0 0 1 2 2v1.6a3 3 0 0 1-3 3h-12a3 3 0 0 1-3-3V128a2 2 0 0 1 2-2z" fill="#F6A757"/>
-          <path d="M287 126h14a2 2 0 0 1 2 2v1.6a3 3 0 0 1-3 3h-12a3 3 0 0 1-3-3V128a2 2 0 0 1 2-2z" fill="#F6A757"/>
-        </g>
-
-        <!-- little heart -->
-        <path d="M312 26c1.6-2.4 5-2 5.6.6.5-2.6 3.9-3 5.5-.6 1.9 2.8-1.6 6-5.6 8.4-4-2.4-7.4-5.6-5.5-8.4z" fill="#FF9F7A" opacity=".85"/>
-
-        <!-- desk -->
-        <rect x="0" y="132" width="358" height="48" fill="url(#deskG)"/>
-        <rect x="0" y="132" width="358" height="3" fill="#FCE8CC" opacity=".95"/>
-
-        <!-- laptop -->
-        <rect x="168" y="128" width="62" height="7" rx="3.4" fill="#C9A67F"/>
-        <rect x="179" y="104" width="44" height="25" rx="3.2" fill="#4E4239"/>
-        <rect x="182.5" y="107.2" width="37" height="18.6" rx="1.8" fill="#FFE7C4"/>
-        <rect x="185.5" y="110" width="20" height="2.3" rx="1.1" fill="#F2B673"/>
-        <rect x="185.5" y="114.2" width="30" height="2.3" rx="1.1" fill="#F7CB99"/>
-        <rect x="185.5" y="118.4" width="14" height="2.3" rx="1.1" fill="#F7CB99"/>
-
-        <!-- mug + papers -->
-        <rect x="143" y="120" width="13" height="12" rx="3" fill="#fff"/>
-        <path d="M156 123h2.6a2.8 2.8 0 0 1 0 5.6H156" fill="none" stroke="#fff" stroke-width="1.9"/>
-        <ellipse cx="149.5" cy="120.4" rx="6.5" ry="1.7" fill="#F5DCC0"/>
-        <rect x="113" y="125" width="24" height="7" rx="2" fill="#FFFDF8"/>
-        <rect x="115" y="121" width="20" height="6" rx="2" fill="#FFF6E6"/>
-      </svg>
-
-      <div class="bubble">
-        <span class="who"><i></i>나나</span>
-        <p>오늘 발송대기 <b>54건</b>,<br>쿠팡 소명 진행 중!</p>
+    <div class="ws">
+      <span class="eyebrow"><i></i>WORKSPACE · 나나 비서실</span>
+      <p class="ws-hi"><b>오현아 님</b>, 오늘 챙길<br><b class="n">5</b>개 파트가 준비돼 있어요</p>
+      <p class="ws-sub">지도 위 방 핀을 누르면 그 파트가 바로 열려요.</p>
+      <div class="ws-chips">
+        <span class="chip"><i class="c"></i>이번 주 마감 5건</span>
+        <span class="chip"><i class="o"></i>발송 대기 54건</span>
+        <span class="chip"><i class="g"></i>정산 47.8만</span>
       </div>
+    </div>
+
+    <div class="map-card">
+      <div class="map-head">
+        <span class="eyebrow">OFFICE MAP · 5 ROOMS</span>
+        <em>핀을 눌러 이동</em>
+      </div>
+      <div class="map-wrap">
+        <picture>
+          <source srcset="office-map.webp" type="image/webp">
+          <img src="office-map.png" width="1000" height="750" alt="나나가 앉아 일하는 오피스 방" decoding="async">
+        </picture>
+        <button class="pin" style="left:17%;top:34%;--pa:#C4691F" data-sheet="openoda" data-accent="#C4691F" data-title="오픈오다" aria-label="오픈오다 열기"><i></i>오픈오다<em class="pd"></em></button>
+        <button class="pin" style="left:52%;top:12%;--pa:#A2762F" data-sheet="marketing" data-accent="#A2762F" data-title="숏폼·카페24" aria-label="숏폼·카페24 열기"><i></i>숏폼·카페24</button>
+        <button class="pin" style="left:83%;top:32%;--pa:#3C8359" data-sheet="ec" data-accent="#C0503A" data-title="에뚜와·쿠팡" aria-label="에뚜와·쿠팡 열기"><i></i>에뚜와·쿠팡<em class="pd"></em></button>
+        <button class="pin" style="left:81%;top:64%;--pa:#C0557C" data-sheet="maison" data-accent="#C0557C" data-title="메종드플랫" aria-label="메종드플랫 열기"><i></i>메종드플랫<em class="pd"></em></button>
+        <button class="pin" style="left:30%;top:87%;--pa:#6B5BB5" data-sheet="lh" data-accent="#6B5BB5" data-title="주거·일정" aria-label="주거·일정 열기"><i></i>주거·일정<em class="pd"></em></button>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <h2>이번 주 마감 <span>5</span></h2>
+      <em>D-DAY 자동 계산</em>
+    </div>
+
+    <div class="dday-card">
+      <button class="dd" data-due="2026-11-30" data-sheet="lh" data-accent="#6B5BB5" data-title="주거·일정">
+        <span class="dd-badge"><b>D-DAY</b><span>11/30</span></span>
+        <span class="dd-txt">
+          <b>권리분석 접수 · 41택배 집하</b>
+          <p>오늘 안에 · 접수 확인 + 이지어드민 라벨 41장 일괄배송</p>
+        </span>
+      </button>
+      <button class="dd" data-due="2026-12-02" data-done="1" data-sheet="etoile" data-accent="#3C8359" data-title="에뚜와프로덕트">
+        <span class="dd-badge"><b>D-2</b><span>12/02</span></span>
+        <span class="dd-txt">
+          <b>에뚜와 피스타치오 10kg 발송기한</b>
+          <p>정○○ 님 10kg · 오전 발송 완료</p>
+        </span>
+      </button>
+      <button class="dd" data-due="2026-12-03" data-sheet="openoda" data-accent="#C4691F" data-title="오픈오다">
+        <span class="dd-badge"><b>D-3</b><span>12/03</span></span>
+        <span class="dd-txt">
+          <b>오픈오다 보류 4건 고객확인</b>
+          <p>10:00 예약 · 단독결제·울산 건 포함 고객 확인</p>
+        </span>
+      </button>
+      <button class="dd" data-due="2026-12-10" data-sheet="maison" data-accent="#C0557C" data-title="메종드플랫">
+        <span class="dd-badge"><b>D-10</b><span>12/10</span></span>
+        <span class="dd-txt">
+          <b>메종드플랫 강○○ 감자인형 기한</b>
+          <p>송장 발번 필요 · 주문 메모·인형번호 라벨 확인</p>
+        </span>
+      </button>
+      <button class="dd" data-due="2026-12-11" data-sheet="maison" data-accent="#C0557C" data-title="메종드플랫">
+        <span class="dd-badge"><b>D-11</b><span>12/11</span></span>
+        <span class="dd-txt">
+          <b>메종드플랫 추○○ 감자인형 기한</b>
+          <p>송장 발번 필요 · 같은 주소 합배송 여부 확인</p>
+        </span>
+      </button>
     </div>
 
     <div class="kpi">
@@ -513,7 +567,7 @@
         <p class="sub">상품준비 52 · 배송중 4</p>
         <ul>
           <li>46건 복구 완료</li>
-          <li>현금영수증 6건 91,000원</li>
+          <li>현금영수증 7건 106,000원</li>
           <li>포인트 8,280P</li>
         </ul>
         <span class="more">상세 보기
@@ -559,7 +613,7 @@
         <ul>
           <li>사유: 주문이행률</li>
           <li>문제 옵션ID 2건</li>
-          <li>개선계획서 회신 준비</li>
+          <li>개선계획서 14:30 회신</li>
         </ul>
         <span class="more">상세 보기
           <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
@@ -606,7 +660,7 @@
       <span class="chev">›</span>
     </button>
 
-    <p class="foot">2026-11-30 14:00 기준 · 나나가 확인한 내용이에요<br>새 소식이 생기면 나나에게 말해 주세요</p>
+    <p class="foot">2026-11-30 15:00 기준 · 나나가 확인한 내용이에요<br>새 소식이 생기면 나나에게 말해 주세요</p>
   </section>
 
   <!-- ================= TODO ================= -->
@@ -631,8 +685,8 @@
           <input type="checkbox" data-todo="coupang-plan">
           <span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>
           <span class="txt">
-            <b>쿠팡 개선계획서 회신 준비</b>
-            <em>문제 옵션ID 2건(95205733624·95551115885) 증빙자료 첨부</em>
+            <b>쿠팡 소명 결과 확인</b>
+            <em>14:30 개선계획서 회신 완료 · 결과 회신 대기 · 옵션ID 2건</em>
             <span class="tag red">노출정지 해제</span>
           </span>
         </label>
@@ -640,8 +694,8 @@
           <input type="checkbox" data-todo="openoda-cash">
           <span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>
           <span class="txt">
-            <b>오픈오다 현금영수증 6건 발행</b>
-            <em>합계 91,000원 · 미발행 상태</em>
+            <b>오픈오다 현금영수증 7건 발행</b>
+            <em>합계 106,000원 · 미발행 상태</em>
             <span class="tag orange">오픈오다</span>
           </span>
         </label>
@@ -834,13 +888,44 @@
     </div>
     <div class="sheet-body" id="sheet-body"></div>
     <div class="sheet-foot">
-      <span>2026-11-30 14:00 기준</span>
+      <span>2026-11-30 15:00 기준</span>
       <button type="button" id="sheet-ok">확인</button>
     </div>
   </div>
 </div>
 
 <!-- ================= TEMPLATES ================= -->
+<template id="tpl-ec" data-ico="🥜">
+  <div class="dstat">
+    <div><b>0<em>건</em></b><span>에뚜와 준비</span></div>
+    <div><b>4<em>건</em></b><span>배송중</span></div>
+    <div><b>정지</b><span>쿠팡 노출</span></div>
+  </div>
+  <h4 class="dsec">에뚜와프로덕트</h4>
+  <div class="drow"><span class="di">📮</span><span class="dc"><b>오늘 발송 · 준비 0건</b><p>정○○ 10kg · 이○○ 2건 오전 발송 완료 · 배송중 4건이에요.</p></span></div>
+  <div class="drow"><span class="di">💰</span><span class="dc"><b>정산 478,267원 입금</b><p>피스타치오 전용 몰 정산이 오늘 들어왔어요.</p></span></div>
+  <h4 class="dsec">쿠팡 윙</h4>
+  <div class="drow"><span class="di">⛔</span><span class="dc"><b>전체 상품 노출정지</b><p>사유는 <strong>주문이행률</strong> · 문제 옵션ID 2건(95205733624 · 95551115885).</p></span></div>
+  <div class="drow"><span class="di">📨</span><span class="dc"><b>개선계획서 회신</b><p>오늘 <strong>14:30</strong>에 쿠팡 담당자에게 소명·증빙을 보냈어요. 결과를 기다리는 중이에요.</p></span></div>
+  <div class="dnote">회신이 오면 <b>노출 재개 여부</b>를 바로 알려드릴게요.</div>
+</template>
+
+<template id="tpl-marketing" data-ico="🎬">
+  <div class="dstat">
+    <div><b>2<em>개</em></b><span>인스타 계정</span></div>
+    <div><b>숏폼</b><span>제작 완료</span></div>
+    <div><b>2<em>몰</em></b><span>카페24</span></div>
+  </div>
+  <h4 class="dsec">숏폼 · SNS</h4>
+  <div class="drow"><span class="di">🎬</span><span class="dc"><b>틱톡 · 릴스 세로 영상</b><p>샤오홍슈 원본에 자막 가림과 한국어 더빙을 얹은 <strong>깝죽 스타일</strong>로 만들어 뒀어요.</p></span></div>
+  <div class="drow"><span class="di">📸</span><span class="dc"><b>인스타그램 2개 계정</b><p>11/25부터 상품 게시 시작 · 템플릿으로 사진 6장 구성을 해요.</p></span></div>
+  <div class="drow"><span class="di">🧵</span><span class="dc"><b>스레드 · 네이버 클립</b><p>지금은 올리지 않아요. 말씀하실 때 바로 올릴게요.</p></span></div>
+  <h4 class="dsec">카페24</h4>
+  <div class="drow"><span class="di">🏷️</span><span class="dc"><b>한국어몰 · 일문몰</b><p>투명 로고 + 메인 배너 3종(코트 · 퍼자켓 · 레더백) 교체 완료.</p></span></div>
+  <div class="drow"><span class="di">💳</span><span class="dc"><b>해외결제 연동</b><p>오픈오다 연결 대기 상태예요.</p></span></div>
+  <div class="dnote">올릴 시점만 정해 주시면 <b>스레드·클립도 바로</b> 올려요.</div>
+</template>
+
 <template id="tpl-channels" data-ico="📡">
   <div class="dstat">
     <div><b>5<em>개</em></b><span>가동 채널</span></div>
@@ -848,7 +933,7 @@
     <div><b>478,267</b><span>정산 입금</span></div>
   </div>
   <h4 class="dsec">채널 상태</h4>
-  <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 · 준비 52</b><p>상품준비 52건, 배송중 4건, 현금영수증 6건</p></span></div>
+  <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 · 준비 52</b><p>상품준비 52건, 배송중 4건, 현금영수증 7건</p></span></div>
   <div class="drow"><span class="di">👗</span><span class="dc"><b>메종드플랫 · 준비 2</b><p>감자인형 배송준비 2건, 수정요청 3건</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 · 배송중 4</b><p>오늘 발송 완료, 준비 0건</p></span></div>
   <div class="drow"><span class="di">🚚</span><span class="dc"><b>쿠팡 윙 · 소명중</b><p>전체 상품 노출정지 (주문이행률)</p></span></div>
@@ -874,13 +959,13 @@
   <div class="dstat">
     <div><b>1<em>건</em></b><span>쿠팡 소명</span></div>
     <div><b>3<em>건</em></b><span>수정요청</span></div>
-    <div><b>6<em>건</em></b><span>현금영수증</span></div>
+    <div><b>7<em>건</em></b><span>현금영수증</span></div>
   </div>
-  <p class="dstat-note">확인·조치 <b>4건</b>은 쿠팡 소명 1 + 수정요청 3이에요. 현금영수증 6건은 오픈오다에서 따로 챙겨요.</p>
+  <p class="dstat-note">확인·조치 <b>4건</b>은 쿠팡 소명 1 + 수정요청 3이에요. 현금영수증 7건은 오픈오다에서 따로 챙겨요.</p>
   <h4 class="dsec">바로 손봐야 하는 것</h4>
-  <div class="drow"><span class="di">🚚</span><span class="dc"><b>쿠팡 전체 노출정지</b><p>문제 옵션ID <strong>2건</strong>(95205733624 · 95551115885) 조사 후 개선계획서 회신을 준비 중이에요.</p></span></div>
+  <div class="drow"><span class="di">🚚</span><span class="dc"><b>쿠팡 전체 노출정지</b><p>문제 옵션ID <strong>2건</strong>(95205733624 · 95551115885) 조사 후 개선계획서를 14:30에 회신했어요(결과 대기).</p></span></div>
   <div class="drow"><span class="di">👗</span><span class="dc"><b>메종드플랫 수정요청 3건</b><p>2026.10.19 접수 · 복원요청중·승인대기. 지갑 상품의 <strong>#인트레치아토</strong> 태그는 삭제·저장 완료했어요.</p></span></div>
-  <div class="drow"><span class="di">🧾</span><span class="dc"><b>오픈오다 현금영수증 6건</b><p>합계 <strong>91,000원</strong> · 아직 미발행 상태예요.</p></span></div>
+  <div class="drow"><span class="di">🧾</span><span class="dc"><b>오픈오다 현금영수증 7건</b><p>합계 <strong>106,000원</strong> · 아직 미발행 상태예요.</p></span></div>
   <div class="dnote">쿠팡은 소명을 회신하기 전까지 <b>노출이 막혀</b> 있어서 오늘 안에 정리하는 게 좋아요.</div>
 </template>
 
@@ -900,12 +985,12 @@
   <div class="dstat">
     <div><b>52<em>건</em></b><span>상품준비</span></div>
     <div><b>4<em>건</em></b><span>배송중</span></div>
-    <div><b>6<em>건</em></b><span>현금영수증</span></div>
+    <div><b>7<em>건</em></b><span>현금영수증</span></div>
   </div>
   <h4 class="dsec">준비 · 배송</h4>
   <div class="drow"><span class="di">📦</span><span class="dc"><b>상품준비 52건</b><p><strong>46건 복구 완료</strong> · 보류 4건은 12/03에 확인하기로 했어요.</p></span></div>
   <div class="drow"><span class="di">🚚</span><span class="dc"><b>배송중 4건</b><p>1128-001 포함 · 운송장 등록이 빠진 건이 없는지 확인해 주세요.</p></span></div>
-  <div class="drow"><span class="di">🧾</span><span class="dc"><b>현금영수증 미발행 6건</b><p>합계 <strong>91,000원</strong> · 발행이 필요해요.</p></span></div>
+  <div class="drow"><span class="di">🧾</span><span class="dc"><b>현금영수증 미발행 7건</b><p>합계 <strong>106,000원</strong> · 발행이 필요해요.</p></span></div>
   <h4 class="dsec">그 외</h4>
   <div class="drow"><span class="di">🪙</span><span class="dc"><b>포인트 8,280P</b><p>보유 포인트 · 주문에 사용할 수 있어요.</p></span></div>
   <div class="dnote">오픈오다는 <b>09:00 · 15:00 · 21:00</b> 주문 보고 대상 채널이에요.</div>
@@ -947,15 +1032,15 @@
   <div class="dstat">
     <div><b>정지</b><span>노출 상태</span></div>
     <div><b>2<em>건</em></b><span>문제 옵션</span></div>
-    <div><b>준비</b><span>소명 단계</span></div>
+    <div><b>회신</b><span>결과 대기</span></div>
   </div>
   <h4 class="dsec">무슨 일이 났나</h4>
   <div class="drow"><span class="di">⛔</span><span class="dc"><b>전체 상품 노출정지</b><p>사유는 <strong>주문이행률</strong>이에요. 판매자 코드 A01431627 / 에뚜와프로덕트.</p></span></div>
   <div class="drow"><span class="di">🔎</span><span class="dc"><b>문제 옵션ID 95205733624</b><p>어떤 상품·주문인지 확인 중이에요.</p></span></div>
   <div class="drow"><span class="di">🔎</span><span class="dc"><b>문제 옵션ID 95551115885</b><p>어떤 상품·주문인지 확인 중이에요.</p></span></div>
-  <h4 class="dsec">회신 준비</h4>
-  <div class="drow"><span class="di">📝</span><span class="dc"><b>개선계획서 + 증빙자료</b><p>쿠팡이 보낸 양식(문제상품 리스트·증빙자료 예시)에 맞춰 회신할 준비 중이에요.</p></span></div>
-  <div class="dnote">소명이 끝나기 전까지 쿠팡 노출은 <b>막혀 있어요</b>. 오늘 회신하는 걸 목표로 잡았어요.</div>
+  <h4 class="dsec">회신 완료</h4>
+  <div class="drow"><span class="di">📨</span><span class="dc"><b>개선계획서 + 증빙자료</b><p>오늘 <strong>14:30</strong>에 쿠팡 담당자에게 소명 메일을 보냈어요. 결과를 기다리는 중이에요.</p></span></div>
+  <div class="dnote">결과가 오기 전까지 쿠팡 노출은 <b>막혀 있어요</b>. 회신이 오면 바로 알려드릴게요.</div>
 </template>
 
 <template id="tpl-cafe24" data-ico="🏷️">
@@ -1103,6 +1188,27 @@
         var st = row.querySelector(".st");
         if(st) st.textContent = (next > mins ? "다음" : "내일");
       }
+    });
+  })();
+
+  /* ---------- 이번 주 마감 D-DAY ---------- */
+  (function(){
+    function pad(n){ return n < 10 ? "0" + n : "" + n; }
+    var today = new Date(); today.setHours(0,0,0,0);
+    $$("[data-due]").forEach(function(el){
+      var p = el.getAttribute("data-due").split("-").map(Number);
+      var due = new Date(p[0], p[1]-1, p[2]); due.setHours(0,0,0,0);
+      var diff = Math.round((due - today) / 86400000);
+      var badge = el.querySelector(".dd-badge b");
+      var dateEl = el.querySelector(".dd-badge > span");
+      if(el.getAttribute("data-done") === "1"){
+        el.classList.add("done");
+        if(badge) badge.textContent = "완료";
+      } else {
+        if(badge) badge.textContent = diff === 0 ? "D-DAY" : (diff > 0 ? "D-" + diff : "D+" + Math.abs(diff));
+        if(diff === 1) el.classList.add("soon");
+      }
+      if(dateEl) dateEl.textContent = p[1] + "/" + pad(p[2]);
     });
   })();
 
