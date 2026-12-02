@@ -473,7 +473,7 @@
       <p class="ws-sub">지도 위 방 핀을 누르면 그 파트가 바로 열려요.</p>
       <div class="ws-chips">
         <span class="chip"><i class="c"></i>이번 주 마감 5건</span>
-        <span class="chip"><i class="o"></i>발송 대기 56건</span>
+        <span class="chip"><i class="o"></i>발송 대기 54건</span>
         <span class="chip"><i class="g"></i>정산 91.4만</span>
       </div>
     </div>
@@ -543,8 +543,8 @@
       <button data-sheet="channels" data-accent="#D96E22" data-title="가동 채널 5개" aria-label="가동 채널 상세">
         <b>5<em>개</em></b><span>가동 채널</span>
       </button>
-      <button data-sheet="pending" data-accent="#D96E22" data-title="발송·준비 대기 56건" aria-label="발송 대기 상세">
-        <b class="hi">56<em>건</em></b><span>발송 대기</span>
+      <button data-sheet="pending" data-accent="#D96E22" data-title="발송·준비 대기 54건" aria-label="발송 대기 상세">
+        <b class="hi">54<em>건</em></b><span>발송 대기</span>
       </button>
       <button data-sheet="actions" data-accent="#C9523C" data-title="확인·조치 대기 4건" aria-label="확인 조치 대기 상세">
         <b class="warn">4<em>건</em></b><span>조치 대기</span>
@@ -562,9 +562,9 @@
     <div class="cards">
       <button class="card" style="--tint:#FFF3E6;--accent:#C4691F"
               data-sheet="openoda" data-accent="#C4691F" data-title="오픈오다">
-        <div class="card-top"><span class="card-ico">🛍️</span><span class="badge">준비 52</span></div>
+        <div class="card-top"><span class="card-ico">🛍️</span><span class="badge">준비 50</span></div>
         <h3>오픈오다</h3>
-        <p class="sub">상품준비 52 · 배송중 4</p>
+        <p class="sub">상품준비 50 · 배송중 2</p>
         <ul>
           <li>46건 복구 완료</li>
           <li>현금영수증 7건 106,000원</li>
@@ -660,7 +660,7 @@
       <span class="chev">›</span>
     </button>
 
-    <p class="foot">2026-12-02 09:00 기준 · 나나가 확인한 내용이에요<br>새 소식이 생기면 나나에게 말해 주세요</p>
+    <p class="foot">2026-12-02 15:00 기준 · 나나가 확인한 내용이에요<br>새 소식이 생기면 나나에게 말해 주세요</p>
   </section>
 
   <!-- ================= TODO ================= -->
@@ -888,7 +888,7 @@
     </div>
     <div class="sheet-body" id="sheet-body"></div>
     <div class="sheet-foot">
-      <span>2026-12-02 09:00 기준</span>
+      <span>2026-12-02 15:00 기준</span>
       <button type="button" id="sheet-ok">확인</button>
     </div>
   </div>
@@ -929,11 +929,11 @@
 <template id="tpl-channels" data-ico="📡">
   <div class="dstat">
     <div><b>5<em>개</em></b><span>가동 채널</span></div>
-    <div><b>56<em>건</em></b><span>발송 대기</span></div>
+    <div><b>54<em>건</em></b><span>발송 대기</span></div>
     <div><b>914,561</b><span>정산 입금</span></div>
   </div>
   <h4 class="dsec">채널 상태</h4>
-  <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 · 준비 52</b><p>상품준비 52건, 배송중 4건, 현금영수증 7건</p></span></div>
+  <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 · 준비 50</b><p>상품준비 50건, 배송중 2건, 현금영수증 7건</p></span></div>
   <div class="drow"><span class="di">👗</span><span class="dc"><b>메종드플랫 · 준비 3</b><p>12/01 신규주문 2건 · 송장 대기 3건, 수정요청 3건</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 · 배송중 4</b><p>오늘 신규 0건, 발송대기 1건, 정산 914,561원 입금</p></span></div>
   <div class="drow"><span class="di">🚚</span><span class="dc"><b>쿠팡 윙 · 소명중</b><p>전체 상품 노출정지 (주문이행률)</p></span></div>
@@ -943,13 +943,13 @@
 
 <template id="tpl-pending" data-ico="📦">
   <div class="dstat">
-    <div><b>52<em>건</em></b><span>오픈오다</span></div>
+    <div><b>50<em>건</em></b><span>오픈오다</span></div>
     <div><b>3<em>건</em></b><span>메종드플랫</span></div>
-    <div><b>56<em>건</em></b><span>합계</span></div>
+    <div><b>54<em>건</em></b><span>합계</span></div>
   </div>
   <h4 class="dsec">무엇이 남아 있나</h4>
-  <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 상품준비 52건</b><p><strong>46건 복구 완료</strong>, 보류 4건은 12/03 확인 예정이에요.</p></span></div>
-  <div class="drow"><span class="di">🚚</span><span class="dc"><b>오픈오다 배송중 4건</b><p>1128-001 포함 · 운송장 등록 상태를 확인해 주세요.</p></span></div>
+  <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 상품준비 50건</b><p><strong>46건 복구 완료</strong>, 보류 4건은 12/03 확인 예정이에요. 09:00 52건에서 2건이 배송 시작됐어요.</p></span></div>
+  <div class="drow"><span class="di">🚚</span><span class="dc"><b>오픈오다 배송중 2건</b><p>하승희 코트 198,000원(CJ 523027063034) · 우리 자켓 148,000원(CJ 523027063104) — 11:42 운송장 등록됐어요.</p></span></div>
   <div class="drow"><span class="di">👗</span><span class="dc"><b>메종드플랫 3건</b><p>오늘 신규주문 2건 포함 · 강○○ 12/10 · 추○○ 12/11 기한, 송장 미입력이에요.</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 1건</b><p>발송대기 1건(오늘 신규주문 0) · 주문 상세는 로그인해야 확인돼요.</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 0건</b><p>정○○ 10kg · 이○○ 2건 오전 발송 완료.</p></span></div>
@@ -984,17 +984,18 @@
 
 <template id="tpl-openoda" data-ico="🛍️">
   <div class="dstat">
-    <div><b>52<em>건</em></b><span>상품준비</span></div>
-    <div><b>4<em>건</em></b><span>배송중</span></div>
+    <div><b>50<em>건</em></b><span>상품준비</span></div>
+    <div><b>2<em>건</em></b><span>배송중</span></div>
     <div><b>7<em>건</em></b><span>현금영수증</span></div>
   </div>
   <h4 class="dsec">준비 · 배송</h4>
-  <div class="drow"><span class="di">🕒</span><span class="dc"><b>09:00 확인 · 신규 주문 0건</b><p>전체 92 / 상품준비 52 / 배송중 4 / 수령 완료 11 / 취소됨 23 — 12/01 21:00과 같아요. 12/02 방문 <strong>0회</strong>·주문 0·매출 0원(7일 방문 46회).</p></span></div>
-  <div class="drow"><span class="di">📦</span><span class="dc"><b>상품준비 52건</b><p><strong>46건 복구 완료</strong> · 보류 4건은 12/03에 확인하기로 했어요.</p></span></div>
-  <div class="drow"><span class="di">🚚</span><span class="dc"><b>배송중 4건</b><p>1128-001 포함 · 운송장 등록이 빠진 건이 없는지 확인해 주세요.</p></span></div>
+  <div class="drow"><span class="di">🕒</span><span class="dc"><b>15:00 확인 · 신규 주문 0건</b><p>전체 92 / 상품준비 50 / 배송중 2 / 수령 완료 15 / 취소됨 23 — 09:00과 비교해 수령 완료가 <strong>11→15</strong>로 늘었어요. 12/02 방문 <strong>0회</strong>·주문 0·매출 0원.</p></span></div>
+  <div class="drow"><span class="di">✅</span><span class="dc"><b>오전 11:42~11:44 처리 6건</b><p>배송 완료 4건(장○○ 15,000 · 비회원 109,000 · 박하은 89,000 · 유수정 148,000), 배송 시작 2건(하승희 코트 198,000 · 우리 자켓 148,000).</p></span></div>
+  <div class="drow"><span class="di">📦</span><span class="dc"><b>상품준비 50건</b><p><strong>46건 복구 완료</strong> · 보류 4건은 12/03에 확인하기로 했어요.</p></span></div>
+  <div class="drow"><span class="di">🚚</span><span class="dc"><b>배송중 2건</b><p>하승희(CJ 523027063034) · 우리(CJ 523027063104) · 운송장 등록이 빠진 건이 없는지 확인해 주세요.</p></span></div>
   <div class="drow"><span class="di">🧾</span><span class="dc"><b>현금영수증 미발행 7건</b><p>합계 <strong>106,000원</strong> · 발행이 필요해요.</p></span></div>
   <h4 class="dsec">그 외</h4>
-  <div class="drow"><span class="di">🪙</span><span class="dc"><b>포인트 8,280P</b><p>보유 포인트 · 주문에 사용할 수 있어요.</p></span></div>
+  <div class="drow"><span class="di">🪙</span><span class="dc"><b>포인트 8,240P</b><p>보유 포인트 · 11:43~11:44 배송 완료 알림톡 4건에 40P가 차감됐어요. 알림 기준 10,000P보다 적어요.</p></span></div>
   <div class="dnote">오픈오다는 <b>09:00 · 15:00 · 21:00</b> 주문 보고 대상 채널이에요.</div>
 </template>
 
