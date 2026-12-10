@@ -474,7 +474,7 @@
       <div class="ws-chips">
         <span class="chip"><i class="c"></i>이번 주 마감 5건</span>
         <span class="chip"><i class="o"></i>발송 대기 1건</span>
-        <span class="chip"><i class="g"></i>정산 8.3만</span>
+        <span class="chip"><i class="g"></i>정산 33.4만</span>
       </div>
     </div>
 
@@ -549,8 +549,8 @@
       <button data-sheet="actions" data-accent="#C9523C" data-title="확인·조치 대기 3건" aria-label="확인 조치 대기 상세">
         <b class="warn">3<em>건</em></b><span>조치 대기</span>
       </button>
-      <button data-sheet="settle" data-accent="#3C8359" data-title="오늘 정산 입금 83,267원" aria-label="정산 입금 상세">
-        <b>8.3<em>만</em></b><span>정산 입금</span>
+      <button data-sheet="settle" data-accent="#3C8359" data-title="오늘 정산 입금 33만원" aria-label="정산 입금 상세">
+        <b>33.4<em>만</em></b><span>정산 입금</span>
       </button>
     </div>
 
@@ -906,6 +906,7 @@
   <h4 class="dsec">에뚜와프로덕트</h4>
   <div class="drow"><span class="di">📮</span><span class="dc"><b>12/10 임○○ 10kg 배송중 전환 · 새 리뷰 4건</b><p>발주확인 + 송장 <code>5123-5398-7871</code>로 <strong>배송중</strong> 전환을 마쳤고(12/10 집하), 12/10 15:00 현재 새 주문현황 메일은 없어 <strong>발송대기 0</strong>이에요. 오늘 14:30 기준으로 <strong>새로 작성된 리뷰 4건</strong>이 생겼는데 내용은 웹 미접속이라 확인하지 못했고, 답글을 달지 여부는 대표님 지시를 기다리고 있어요.</p></span></div>
   <div class="drow"><span class="di">📮</span><span class="dc"><b>발송대기 0 · 배송중 3</b><p>15:54에 <strong>소○○ 10kg(CJ 512339818364)</strong> · <strong>최○○ 1kg×2(CJ 512339813490)</strong> 송장을 입력해 발송처리했어요. 17:24 <strong>에뚜와프로덕트 주문현황 메일</strong>도 <strong>신규 0 · 발송대기 0</strong>으로 맞아요(리뷰 2건 표시).</p></span></div>
+  <div class="drow"><span class="di">💰</span><span class="dc"><b>정산 334,734원 입금 (12/10)</b><p>12/10 04:59 하나은행으로 입금 완료 메일이 09:23에 왔어요. 직전은 12/09 83,267원 · 12/08 52,751원 · 12/07 1,336,193원이에요.</p></span></div>
   <div class="drow"><span class="di">💰</span><span class="dc"><b>정산 83,267원 입금 (12/09)</b><p>12/09 04:45 하나은행으로 입금 완료 메일이 09:15에 왔어요. 직전은 12/08 52,751원 · 12/07 1,336,193원 · 12/01 914,561원이었어요.</p></span></div>
   <h4 class="dsec">쿠팡 윙</h4>
   <div class="drow"><span class="di">✅</span><span class="dc"><b>전체 상품 노출정지 해제</b><p>12/03 10:46 해제 안내 메일 이후 12/09 15:00 쿠팡 윙에도 배너가 없어요. 다만 19:35에 피스타치오 4종을 판매중지해서 <strong>판매중 22</strong> · 품절 1 · 노출제한 0이에요.</p></span></div>
@@ -932,7 +933,7 @@
   <div class="dstat">
     <div><b>5<em>개</em></b><span>가동 채널</span></div>
     <div><b>1<em>건</em></b><span>발송 대기</span></div>
-    <div><b>83,267</b><span>정산 입금</span></div>
+    <div><b>334,734</b><span>정산 입금</span></div>
   </div>
   <h4 class="dsec">채널 상태</h4>
   <div class="drow"><span class="di">🛍️</span><span class="dc"><b>오픈오다 · 준비 1</b><p>12/10 15:00 기준 상품준비 <strong>1건</strong>(<code>1122-004</code> dlsgud_ 부분취소 대기), 픽업 가능·배송중 <strong>51건</strong>, 현금영수증 7건 · 오늘 12/10 방문 6회 · 셔니 3건(<code>1120-026</code>·<code>1121-003</code>·<code>1121-004</code>) 13:48 배송중 전환됨 · 감자인형 4개 상품 숨김 유지, 신상 40~59번은 판매중</p></span></div>
@@ -980,11 +981,12 @@
 
 <template id="tpl-settle" data-ico="💰">
   <div class="dstat">
-    <div><b>83,267<em>원</em></b><span>오늘 입금</span></div>
+    <div><b>334,734<em>원</em></b><span>오늘 입금</span></div>
     <div><b>에뚜와</b><span>정산 채널</span></div>
     <div><b>완료</b><span>입금 상태</span></div>
   </div>
   <h4 class="dsec">정산 내역</h4>
+  <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 334,734원 (12/10)</b><p>12월 10일 04시 59분 하나은행으로 입금 완료 메일이 09:23에 도착했어요(14:51 전달 완료).</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 83,267원 (12/09)</b><p>12월 09일 04시 45분 하나은행으로 입금 완료 메일이 09:15에 도착했어요(09:23 전달 완료).</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 52,751원 (12/08)</b><p>12월 08일 04시 42분 하나은행으로 입금 완료 메일이 09:15에 왔어요. 피스타치오 전용 몰 정산이에요.</p></span></div>
   <div class="drow"><span class="di">🥜</span><span class="dc"><b>에뚜와프로덕트 1,336,193원 (12/07)</b><p>12월 07일 06시 31분 하나은행으로 입금 완료된 직전 정산이에요.</p></span></div>
